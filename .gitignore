@@ -1,0 +1,27 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# PyInstaller & installer build artifacts
+build/
+dist/
+release/
+installer_payload/
+*.log
+
+# Local app config & temporary files
+config.json
+*.tmp
+result/
+rosterupdate.xml
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
